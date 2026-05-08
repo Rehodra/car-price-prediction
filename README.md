@@ -7,8 +7,7 @@ This is a Machine Learning project that predicts car prices using Linear Regress
 
 ## 📂 Project Files
 
-- `car_price.ipynb` → Data analysis and model training
-- `predict_car_price.ipynb` → Prediction notebook
+- `predict_car_price.ipynb` → Data analysis, model training and Prediction notebook
 - `ford.csv` → Dataset used in the project
 
 ---
